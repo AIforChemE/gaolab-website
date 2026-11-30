@@ -1,5 +1,4 @@
 import { highlights, paperUrl, type Highlight } from './highlights';
-import { members } from './people';
 import { publications } from './site';
 
 type Work = {
@@ -9,7 +8,7 @@ type Work = {
   venue: string;
   url: string;
   summary?: string;
-  image?: { id: string; caption: string; illustration: boolean };
+  figurePage?: string;
   figure?: Pick<Highlight, 'id' | 'figure' | 'caption' | 'name' | 'journal' | 'year'> & { illustration?: boolean };
 };
 
@@ -30,13 +29,13 @@ const works: Work[] = [
   { members: ['yuxuan-zhang'], ...paper('proceduret5'), venue: paper('proceduret5').journal, url: doi('10.1039/D5RE00572H'),
     figure: { id: 'proceduret5', figure: 'Fig. 2', caption: 'The two-stage ProcedureT5 workflow for learning from Pistachio and Organic Syntheses.', name: 'Yuxuan Zhang', journal: paper('proceduret5').journal, year: 2026 },
     summary: 'ProcedureT5 combines chemistry-oriented pretraining and multiple sources of reaction data to predict experimental procedures.' },
-  { members: ['yue-fang'], ...paper('circular-pmma'), venue: paper('circular-pmma').journal, url: doi('10.1016/j.cej.2026.176625'), summary: 'How does the way a polymer is made affect its recycling? This study combines kinetic simulations with Bayesian optimization to explore that question for poly(methyl methacrylate), or PMMA.', image: { id: 'pmma-cycle', caption: 'Kinetic simulation and optimization connect PMMA synthesis and recycling.', illustration: true } },
-  { ...entry('puqing-deng', 2025, 'Biomacromolecules', 'Deep Learning-Assisted Discovery of Protein Entangling Motifs', '10.1021/acs.biomac.4c01243'), summary: 'This study uses amino acid sequences to screen for proteins whose chains may intertwine. The model helps narrow the search for entangling motifs.', image: { id: 'entangling-motifs', caption: 'A sequence-based model screens for protein entangling motifs.', illustration: true } },
+  { members: ['yue-fang'], ...paper('circular-pmma'), venue: paper('circular-pmma').journal, url: doi('10.1016/j.cej.2026.176625'), figure: { id: 'pmma-fig1', figure: 'Fig. 1', caption: 'Experimental and simulated PMMA kinetics and molecular weights during synthesis and recycling.', name: 'Yue Fang', journal: 'Chemical Engineering Journal', year: 2026 }, summary: 'This study combines kinetic simulations with Bayesian optimization to examine how synthesis conditions affect the recycling of poly(methyl methacrylate) (PMMA).' },
+  { ...entry('puqing-deng', 2025, 'Biomacromolecules', 'Deep Learning-Assisted Discovery of Protein Entangling Motifs', '10.1021/acs.biomac.4c01243'), figure: { id: 'entangling-fig1', figure: 'Fig. 1', caption: 'The workflow covers protein structure data, model training, sequence screening and experimental validation.', name: 'Puqing Deng', journal: 'Biomacromolecules', year: 2025 }, summary: 'This study uses amino acid sequences to screen for proteins whose chains may intertwine. The model helps narrow the search for entangling motifs.' },
   { ...entry('puqing-deng', 2025, 'Chemical Science', 'Computational discovery and systematic analysis of protein entangling motifs in nature: from algorithm to database', '10.1039/D4SC08649J'), summary: 'The team developed an algorithm to identify intertwined chains in known protein structures. They collected the motifs in TangleDB so researchers can explore how these arrangements occur in nature.', figure: { id: 'tangledb', figure: 'Fig. 1', caption: 'Workflow for discovering protein entanglement motifs.', name: 'Puqing Deng', journal: 'Chemical Science', year: 2025 } },
-  { ...entry('haifan-zhou', 2025, 'Macromolecules', 'De Novo Design of Polymers with Specified Properties Using Reinforcement Learning', '10.1021/acs.macromol.5c00427'), summary: 'RLPolyG uses reinforcement learning to propose polymers with a target yield strength, the stress at which a material begins to deform permanently. The team evaluated candidate structures with molecular dynamics simulations.', figure: { id: 'polymer-rl-toc', figure: 'TOC graphic · Zhou et al. · CC BY 4.0', caption: 'RLPolyG links yield-strength prediction to reinforcement learning for polymer generation and molecular dynamics validation.', name: 'Haifan Zhou', journal: 'Macromolecules', year: 2025 } },
+  { ...entry('haifan-zhou', 2025, 'Macromolecules', 'De Novo Design of Polymers with Specified Properties Using Reinforcement Learning', '10.1021/acs.macromol.5c00427'), summary: 'RLPolyG uses reinforcement learning to propose polymers with a target yield strength, the stress at which a material begins to deform permanently. The team evaluated candidate structures with molecular dynamics simulations.', figure: { id: 'rlpolyg-fig1', figure: 'Fig. 1 · Zhou et al. · CC BY 4.0', caption: 'RLPolyG predicts polymer yield strength, generates candidates and evaluates them with molecular dynamics simulations.', name: 'Haifan Zhou', journal: 'Macromolecules', year: 2025 }, figurePage: 'https://scholars.cityu.edu.hk/ws/portalfiles/portal/316214453/305329785.pdf#page=3' },
   { ...entry('haifan-zhou', 2024, 'ACS Engineering Au', 'Using Active Learning for the Computational Design of Polymer Molecular Weight Distributions', '10.1021/acsengineeringau.3c00056'), summary: 'Two polymers with the same average molecular weight can have different mixtures of short and long chains. This study uses active learning to search for conditions that produce a target distribution of chain lengths.', figure: { id: 'active-learning', figure: 'Fig. 1', name: 'Haifan Zhou', year: 2024, journal: 'ACS Engineering Au', caption: 'Active learning framework for molecular weight distribution design.' } },
   { ...entry('yufan-chen', 2024, 'Journal of Cheminformatics', 'MolNexTR: a generalized deep learning model for molecular image recognition', '10.1186/s13321-024-00926-w'), summary: 'MolNexTR reads drawings of molecules and converts them into digital structures. This makes the atoms and bonds in a published figure available for computational analysis.', figure: { id: 'molnextr', figure: 'Fig. 4', name: 'Yufan Chen', year: 2024, journal: 'Journal of Cheminformatics', caption: 'MolNexTR architecture for decoding structures from molecular images.' } },
-  { ...entry('yue-fang', 2025, 'Current Opinion in Chemical Engineering', 'Kinetic modeling for radical polymerization and depolymerization', '10.1016/j.coche.2025.101152'), summary: 'This review examines how kinetic models describe the reactions that grow polymer chains and those that break them down. It connects models of radical polymerization with models of depolymerization.', image: { id: 'radical-kinetics', caption: 'Polymer growth and breakdown are the two processes considered in this review.', illustration: true } },
+  { ...entry('yue-fang', 2025, 'Current Opinion in Chemical Engineering', 'Kinetic modeling for radical polymerization and depolymerization', '10.1016/j.coche.2025.101152'), figure: { id: 'radical-kinetics-fig1', figure: 'Fig. 1', caption: 'Polymerization mechanisms and plots of conversion and molecular weight distributions.', name: 'Yue Fang', journal: 'Current Opinion in Chemical Engineering', year: 2025 }, summary: 'This review examines how kinetic models describe the reactions that grow polymer chains and those that break them down. It connects models of radical polymerization with models of depolymerization.' },
   entry(principal, 2024, 'Artificial Intelligence in Manufacturing · Book chapter', 'Machine learning in reaction engineering', '10.1016/B978-0-323-99135-3.00007-5'),
   entry(principal, 2022, 'Industrial & Engineering Chemistry Research', 'Machine Learning and Data Science in Chemical Engineering', '10.1021/acs.iecr.2c01788'),
   entry(principal, 2021, 'Journal of Chemical Information and Modeling', 'Direct Optimization Across Computer-Generated Reaction Networks Balances Materials Use and Feasibility of Synthesis Plans for Molecule Libraries', '10.1021/acs.jcim.0c01032'),
@@ -49,15 +48,5 @@ const works: Work[] = [
 ];
 
 export function memberWork(slug: string) {
-  const selected = works.filter(w => w.members.includes(slug));
-  return selected.map(work => {
-    if (!work.image) return work;
-    const figure = {
-      ...work.image,
-      figure: work.image.illustration ? 'Website illustration' : 'Supporting Information · Fig. S1',
-      journal: work.venue, year: work.year,
-      name: members.find(m => m.slug === slug)!.name,
-    };
-    return { ...work, figure };
-  }).sort((a, b) => b.year - a.year);
+  return works.filter(work => work.members.includes(slug)).sort((a, b) => b.year - a.year);
 }

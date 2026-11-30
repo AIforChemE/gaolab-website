@@ -45,7 +45,7 @@ export default async function MemberProfile({ params }: ProfilePageProps) {
       <div className="profile-details">
         <section>
           <h2>Research interests</h2>
-          <ul>{member.interests.map((interest) => <li key={interest}>{interest}</li>)}</ul>
+          <p>{member.research}</p>
         </section>
         <section>
           <h2>Education</h2>
@@ -61,6 +61,7 @@ export default async function MemberProfile({ params }: ProfilePageProps) {
             <p className="eyebrow">{work.year} · {work.venue}</p>
             <h3><a href={work.url}>{work.title}</a></h3>
             {work.summary && <p>{work.summary}</p>}
+            {work.figurePage && <a href={work.figurePage}>View Figure 1 in the published paper (PDF)</a>}
           </div>
           {work.figure && <PaperFigure paper={work.figure}/>}
         </article>)}

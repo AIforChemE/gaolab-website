@@ -6,6 +6,7 @@ import './styles.css';
 
 export const metadata: Metadata = {
   title: { default: 'The Research Group of Hanyu Gao · HKUST', template: '%s · The Research Group of Hanyu Gao' },
+  icons: { icon: { url: (process.env.NEXT_PUBLIC_BASE_PATH || '') + '/gao-group-mark.svg', type: 'image/svg+xml' } },
   description: 'The Research Group of Hanyu Gao at HKUST develops computational methods for molecular design across scales.',
 };
 
