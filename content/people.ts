@@ -14,7 +14,7 @@ export const members: Member[] = [
   {
     "name": "Prof. Hanyu Gao",
     "role": "Principal investigator",
-    "bio": "Prof. Hanyu Gao joined HKUST in spring 2021 as an assistant professor. He graduated magna cum laude from Tsinghua University in China in 2012 with a bachelor’s degree in chemical engineering. In 2017 he completed his doctorate at Northwestern University in the United States, working with Prof. Linda Broadbelt in Chemical and Biological Engineering. He subsequently held a postdoctoral associate position in Prof. Klavs Jensen’s group at MIT.",
+    "bio": "Hanyu is joining HKUST as an assistant professor in the Spring term 2021. Hanyu obtained his Bachelor’s degree in chemical engineering from Tsinghua University, China, where he was Magna Cum Laude in 2012. He then went to the U.S. and completed his PhD in the Department of Chemical and Biological Engineering at Northwestern University with Prof. Linda Broadbelt in 2017. After that he worked as a postdoctoral associate at MIT in Prof. Klavs Jensen’s group. Hanyu’s research interest lies in using modeling techniques, including simulation, optimization and machine learning, to solve chemical engineering problems ranging from polymer reaction engineering to organic synthesis design.",
     "portrait": "https://hanyugao.com/wp-content/uploads/%E9%AB%98%E5%AF%92%E5%AE%87-1024x1024.jpeg",
     "slug": "hanyu-gao",
     "email": "hanyugao@ust.hk",
@@ -34,7 +34,7 @@ export const members: Member[] = [
   {
     "name": "Puqing Deng",
     "role": "Alumni",
-    "bio": "Puqing received the HKUST Redbird PhD Scholarship.",
+    "bio": "Puqing Deng, HKUST redbird PhD scholarship recipient. His research work focuses on using deep learning to discover and design protein entangling motifs so as to guide the synthesis of topological proteins.",
     "portrait": "https://hanyugao.com/wp-content/uploads/%E9%82%93%E5%9F%94%E6%B8%85-1024x1024.jpeg",
     "slug": "puqing-deng",
     "email": "pdengad@connect.ust.hk",
@@ -50,7 +50,7 @@ export const members: Member[] = [
   {
     "name": "Haifan Zhou",
     "role": "PhD students",
-    "bio": "Haifan graduated from Dalian University of Technology in 2022 with a BS in Applied Chemistry (Elites).",
+    "bio": "Haifan received his B.S. in Applied Chemistry(Elites) from Dalian University of Technology in 2022. He previously worked on machine learning for chemical reaction condition design, and now focuses on reaction reactivity prediction based on deep learning.",
     "portrait": "https://hanyugao.com/wp-content/uploads/haifan-1-1024x1024.jpeg",
     "slug": "haifan-zhou",
     "email": "hzhoubz@connect.ust.hk",
@@ -70,7 +70,7 @@ export const members: Member[] = [
   {
     "name": "Fungho Hung",
     "role": "PhD students",
-    "bio": "At HKUST, Fung Ho earned a chemistry BSc and an MPhil in Chemical and Biological Engineering, working on total synthesis. His doctoral research in the same department is co-supervised by Prof. Fei Sun.",
+    "bio": "Fung Ho graduated from Hong Kong University of Science and Technology with a B.Sc. in Chemistry and MPhil in Chemical and Biological Engineering, where he worked on total synthesis. He is now pursuing his Ph.D. in Chemical and Biological Engineering at HKUST as a co-supervised student with Prof.Fei Sun, where his research focuses on using machine learning for reaction mechanism prediction.",
     "portrait": "https://hanyugao.com/wp-content/uploads/%E6%B4%AA%E5%B3%B0%E7%9A%93-1024x1024.jpeg",
     "slug": "fungho-hung",
     "email": "fhhung@connect.ust.hk",
@@ -94,7 +94,7 @@ export const members: Member[] = [
   {
     "name": "Yuxuan Zhang",
     "role": "PhD students",
-    "bio": "Yuxuan joined the group in autumn 2023 after earning a BEng from Xi’an Jiaotong University in Energy and Power Engineering and an MSc from HKUST in Data-Driven Modeling.",
+    "bio": "Yuxuan received his BEng in Energy and Power Engineering from Xi’an Jiaotong University and his MSc in Data-Driven Modeling from HKUST. He joined the group in 2023 fall and his research interest focuses on using deep learning technology to extract chemical information for automating chemical reaction procedures.",
     "portrait": "https://hanyugao.com/wp-content/uploads/%E5%BC%A0%E7%91%9C%E8%BD%A9.jpeg",
     "slug": "yuxuan-zhang",
     "email": "yzhangms@connect.ust.hk",
@@ -118,7 +118,7 @@ export const members: Member[] = [
   {
     "name": "Yufan Chen",
     "role": "PhD students",
-    "bio": "Yufan holds a BEng from Nanjing University of Aeronautics and Astronautics in Information Engineering and an MSc from HKUST in Electronic Engineering.",
+    "bio": "Yufan received his BEng in Information Engineering from Nanjing University of Aeronautics and Astronautics and MSc in Electronic Engineering in HKUST. His research work include deep learning approach based medical imaging and chemical imformation extraction.",
     "portrait": "https://hanyugao.com/wp-content/uploads/%E9%99%88%E9%9B%A8%E5%87%A1-1024x1024.jpeg",
     "slug": "yufan-chen",
     "email": "ychenkv@connect.ust.hk",
@@ -142,7 +142,7 @@ export const members: Member[] = [
   {
     "name": "Pengbo Wang",
     "role": "PhD students",
-    "bio": "Pengbo joined the group as a research assistant in autumn 2024. He holds a BEng from the University of Jinan in Materials Physics and an MEng from South China University of Technology in Materials and Chemicals.",
+    "bio": "Pengbo received his BEng in Materials Physics from the University of Jinan and his MEng in Materials and Chemicals from the South China University of Technology. He joined the group in Fall 2024 as a research assistant. His research interests focus on computational materials science, particularly the application of machine learning in this field.",
     "portrait": "https://hanyugao.com/wp-content/uploads/WechatIMG16-min-1001x1024.jpeg",
     "slug": "pengbo-wang",
     "email": "Wang.Pb@outlook.com",
@@ -162,7 +162,7 @@ export const members: Member[] = [
   {
     "name": "Zhichao Tan",
     "role": "PhD students",
-    "bio": "Zhichao studied at Tongji University, earning a bachelor’s degree in chemical engineering followed by a master’s degree in environmental engineering. He is pursuing his doctorate at HKUST in Chemical and Biomolecular Engineering with support from the Hong Kong PhD Fellowship Scheme.",
+    "bio": "Zhichao received a bachelor’s degree in chemical engineering and a master’s degree in environmental engineering from Tongji University. Supported by the HKPFS, he is now pursuing a PhD in chemical and biomolecular engineering at HKUST. His research interest lies in using computational techniques to accelerate chemical discovery with particular emphasis on computer-aided synthesis planning.",
     "portrait": "https://hanyugao.com/wp-content/uploads/zhichao_tan.png",
     "slug": "zhichao-tan",
     "email": "ztanaj@connect.ust.hk",
@@ -186,7 +186,7 @@ export const members: Member[] = [
   {
     "name": "Yujian Yuan",
     "role": "PhD students",
-    "bio": "Yujian studied computer science at the University of Chinese Academy of Sciences, earning both his bachelor’s and master’s degrees. He joined the group in 2025.",
+    "bio": "Yuan received his B.S. and M.S. in Computer Science from University of Chinese Academy of Sciences. He joined the group in 2025 and his research interest focuses on chemical information extraction and AI.",
     "portrait": "https://hanyugao.com/wp-content/uploads/WechatIMG355-1024x1024.jpeg",
     "slug": "yujian-yuan",
     "email": "yyuanbn@connect.ust.hk",
@@ -210,7 +210,7 @@ export const members: Member[] = [
   {
     "name": "Jiaxin Xu",
     "role": "PhD students",
-    "bio": "Jiaxin earned both her undergraduate and master’s degrees in chemistry at Wuhan University.",
+    "bio": "Jiaxin Xu received Bachelor’s and Master’s degrees in Chemistry from Wuhan University. Her main research focuses on using machine learning to assist organic synthesis, particularly in predicting reaction conditions and performance.",
     "portrait": "https://hanyugao.com/wp-content/uploads/WechatIMG356-1024x1024.jpeg",
     "slug": "jiaxin-xu",
     "email": "jxuek@connect.ust.hk",
@@ -234,7 +234,7 @@ export const members: Member[] = [
   {
     "name": "Bowen Yu",
     "role": "Alumni",
-    "bio": "Bowen became a member of the group in autumn 2024.",
+    "bio": "Bowen joined the group in Fall 2024. His research focuses on applying machine learning to predict and understand organic chemical reactions, with the goal of advancing reaction discovery and design through data-driven approaches.",
     "portrait": "https://hanyugao.com/wp-content/uploads/WechatIMG286-1-1024x1024.jpeg",
     "slug": "bowen-yu",
     "email": "byuaj@connect.ust.hk",
@@ -254,7 +254,7 @@ export const members: Member[] = [
   {
     "name": "Yue Fang",
     "role": "Alumni",
-    "bio": "Yue joined the group in 2021 after studying at Beijing University of Chemical Technology, where she earned a BE in Polymer Materials and Engineering and an MS in Chemistry.",
+    "bio": "Yue received her B.E. in Polymer Materials and Engineering and her M.S. in Chemistry from Beijing University of Chemical Technology. She joined the group in 2021 and her research interest focuses on investigating structure-property relationships of polymers using simulation techniques and AI.",
     "portrait": "https://hanyugao.com/wp-content/uploads/%E6%96%B9%E6%82%A6-1024x1024.jpeg",
     "slug": "yue-fang",
     "email": "yfangax@connect.ust.hk",
@@ -278,7 +278,7 @@ export const members: Member[] = [
   {
     "name": "Min Hu",
     "role": "Alumni",
-    "bio": "Min is a postdoctoral fellow in Chemical and Biological Engineering. She studied chemistry at Jilin University for her BS and physical chemistry at the University of Science and Technology of China for her doctorate.",
+    "bio": "Min HU is an Post-doctoral Fellow in the Department of Chemical and Biological Engineering. She received her B.S. in Chemistry from Jilin University and completed her PhD in Physical Chemistry at University of Science and Technology of China. She is interested in applying machine learning to guide catalysts screening.",
     "portrait": "https://hanyugao.com/wp-content/uploads/%E8%83%A1%E6%97%BB-1024x1024.jpeg",
     "slug": "min-hu",
     "education": [
@@ -298,7 +298,7 @@ export const members: Member[] = [
   {
     "name": "Tina Leung",
     "role": "Alumni",
-    "bio": "Tina is pursuing undergraduate studies in Chemical and Biological Engineering with an extended major in artificial intelligence. For her individual investigation project with Prof.",
+    "bio": "Tina is currently pursuing her bachelor degree in department of Chemical and Biological Engineering with extended major in AI. She is currently working with Prof. Hanyu Gao for her individual investigation project in deep learning based chemical information extraction.",
     "portrait": "https://hanyugao.com/wp-content/uploads/IMG_6634-1024x1024.jpg",
     "slug": "tina-leung",
     "education": [
