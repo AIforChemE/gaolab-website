@@ -1,0 +1,552 @@
+[
+  {
+    "id": "scholar-ufrVoPGSRksC",
+    "title": "A robotic platform for flow synthesis of organic compounds informed by AI planning",
+    "authors": "Connor W. Coley, Dale A. Thomas, Justin A. M. Lummiss, Jonathan N. Jaworski, Christopher P. Breen, Victor Schultz, Travis Hart, Joshua S. Fishman, Luke Rogers, Prof. Hanyu Gao, Robert W. Hicklin, Pieter P. Plehiers, Joshua Byington, John S. Piotti, William H. Green, A. John Hart, Timothy F. Jamison, Klavs F. Jensen",
+    "journal": "Science",
+    "citation": "365 (6453), eaax1566",
+    "year": 2019,
+    "url": "https://doi.org/10.1126/science.aax1566",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-WF5omc3nYNoC",
+    "title": "Using Machine Learning To Predict Suitable Conditions for Organic Reactions",
+    "authors": "H Gao, TJ Struble, CW Coley, Y Wang, WH Green, KF Jensen",
+    "journal": "ACS central science",
+    "citation": "4 (11), 1465-1476",
+    "year": 2018,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:WF5omc3nYNoC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-bEWYMUwI8FkC",
+    "title": "An automatic end-to-end chemical synthesis development platform powered by large language models",
+    "authors": "Y Ruan, C Lu, N Xu, Y He, Y Chen, J Zhang, J Xuan, J Pan, Q Fang, et al.",
+    "journal": "Nature communications",
+    "citation": "15 (1), 10160",
+    "year": 2024,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:bEWYMUwI8FkC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-4TOpqqG69KYC",
+    "title": "Automated chemical reaction extraction from scientific literature",
+    "authors": "J Guo, AS Ibanez-Lopez, H Gao, V Quach, CW Coley, KF Jensen, et al.",
+    "journal": "Journal of chemical information and modeling",
+    "citation": "62 (9), 2035-2045",
+    "year": 2022,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:4TOpqqG69KYC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-4DMP91E08xMC",
+    "title": "Machine learning for design principles for single atom catalysts towards electrochemical reactions",
+    "authors": "Mohsen Tamtaji, Prof. Hanyu Gao, Md Delowar Hossain, Patrick Ryan Galligan, Hoilun Wong, Zhenjing Liu, Hongwei Liu, Yuting Cai, William A. Goddard, Zhengtang Luo",
+    "journal": "Journal of Materials Chemistry A",
+    "citation": "10 (29), 15309-15331",
+    "year": 2022,
+    "url": "https://doi.org/10.1039/d2ta02039d",
+    "theme": "other"
+  },
+  {
+    "id": "scholar-kNdYIx-mwKoC",
+    "title": "Towards efficient discovery of green synthetic pathways with Monte Carlo tree search and reinforcement learning",
+    "authors": "X Wang, Y Qian, H Gao, CW Coley, Y Mo, R Barzilay, KF Jensen",
+    "journal": "Chemical science",
+    "citation": "11 (40), 10959-10972",
+    "year": 2020,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:kNdYIx-mwKoC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-u-x6o8ySG0sC",
+    "title": "Acceleration of kinetic Monte Carlo method for the simulation of free radical copolymerization through scaling",
+    "authors": "H Gao, LH Oakley, IA Konstantinov, SG Arturo, LJ Broadbelt",
+    "journal": "Industrial & Engineering Chemistry Research",
+    "citation": "54 (48), 11975-11985",
+    "year": 2015,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:u-x6o8ySG0sC",
+    "theme": "polymers"
+  },
+  {
+    "id": "scholar-2osOgNQ5qMEC",
+    "title": "On the modeling of number and weight average molecular weight of polymers",
+    "authors": "H Gao, IA Konstantinov, SG Arturo, LJ Broadbelt",
+    "journal": "Chemical Engineering Journal",
+    "citation": "327, 906-913",
+    "year": 2017,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:2osOgNQ5qMEC",
+    "theme": "polymers"
+  },
+  {
+    "id": "scholar-TFP_iSt0sucC",
+    "title": "Interpretable Machine‐Learning and Big Data Mining to Predict the CO2 Separation in Polymer‐MOF Mixed Matrix Membranes",
+    "authors": "H Wan, Y Fang, M Hu, S Guo, Z Sui, X Huang, Z Liu, Y Zhao, H Liang, et al.",
+    "journal": "Advanced Science",
+    "citation": "12 (16), 2405905",
+    "year": 2025,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:TFP_iSt0sucC",
+    "theme": "polymers"
+  },
+  {
+    "id": "scholar-R3hNpaxXUhUC",
+    "title": "MolNexTR: a generalized deep learning model for molecular image recognition",
+    "authors": "Y Chen, CT Leung, Y Huang, J Sun, H Chen, H Gao",
+    "journal": "Journal of Cheminformatics",
+    "citation": "16 (1), 141",
+    "year": 2024,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:R3hNpaxXUhUC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-aqlVkmm33-oC",
+    "title": "Machine learning and data science in chemical engineering",
+    "authors": "H Gao, LT Zhu, ZH Luo, MA Fraga, IM Hsing",
+    "journal": "Industrial & Engineering Chemistry Research",
+    "citation": "61 (24), 8357-8358",
+    "year": 2022,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:aqlVkmm33-oC",
+    "theme": "other"
+  },
+  {
+    "id": "scholar-d1gkVwhDpl0C",
+    "title": "Acceleration of kinetic monte carlo simulations of free radical copolymerization: A hybrid approach with scaling",
+    "authors": "H Gao, LJ Broadbelt, IA Konstantinov, SG Arturo",
+    "journal": "AIChE Journal",
+    "citation": "63 (9), 4013-4021",
+    "year": 2017,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:d1gkVwhDpl0C",
+    "theme": "polymers"
+  },
+  {
+    "id": "scholar-9ZlFYXVOiuMC",
+    "title": "Effect of SiO2 nano-interphase on the water absorption mechanism of natural fiber reinforced composites: A multi-scale study",
+    "authors": "Xuan Liu, Yue Fang, Prof. Hanyu Gao",
+    "journal": "Applied Surface Science",
+    "citation": "637, 157942",
+    "year": 2023,
+    "url": "https://doi.org/10.1016/j.apsusc.2023.157942",
+    "theme": "polymers"
+  },
+  {
+    "id": "scholar-3fE2CSJIrl8C",
+    "title": "Artificial Intelligence for Computer-Aided Synthesis In Flow: Analysis and Selection of Reaction Components",
+    "authors": "Pieter P. Plehiers, Connor W. Coley, Prof. Hanyu Gao, Florence H. Vermeire, Maarten R. Dobbelaere, Christian V. Stevens, Kevin M. Van Geem, William H. Green",
+    "journal": "Frontiers in Chemical Engineering",
+    "citation": "2, 5",
+    "year": 2020,
+    "url": "https://doi.org/10.3389/fceng.2020.00005",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-qjMakFHDy7sC",
+    "title": "Application and comparison of derivative-free optimization algorithms to control and optimize free radical polymerization simulated using the kinetic Monte Carlo method",
+    "authors": "H Gao, A Waechter, IA Konstantinov, SG Arturo, LJ Broadbelt",
+    "journal": "Computers & Chemical Engineering",
+    "citation": "108, 268-275",
+    "year": 2018,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:qjMakFHDy7sC",
+    "theme": "polymers"
+  },
+  {
+    "id": "scholar-u5HHmVD_uO8C",
+    "title": "Design of copolymers based on sequence distribution for a targeted molecular weight and conversion",
+    "authors": "Venkat Reddy Regatte, Prof. Hanyu Gao, Ivan A. Konstantinov, Steven G. Arturo, Linda J. Broadbelt",
+    "journal": "Macromolecular Theory and Simulations",
+    "citation": "23 (9), 564-574",
+    "year": 2014,
+    "url": "https://doi.org/10.1002/mats.201400037",
+    "theme": "polymers"
+  },
+  {
+    "id": "polymerization",
+    "title": "Scaling acceleration algorithm for hybrid kinetic Monte Carlo simulation of linear radical polymerization",
+    "authors": "Yue Fang, Prof. Hanyu Gao",
+    "journal": "Macromolecules",
+    "citation": "56 (21), 8484-8496",
+    "year": 2023,
+    "url": "https://doi.org/10.1021/acs.macromol.3c01775",
+    "theme": "polymers"
+  },
+  {
+    "id": "reaction-images",
+    "title": "Towards large-scale chemical reaction image parsing via a multimodal large language model",
+    "authors": "Y Chen, CT Leung, J Sun, Y Huang, L Li, H Chen, H Gao",
+    "journal": "Chemical Science",
+    "citation": "16 (45), 21464-21474",
+    "year": 2025,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:isC4tDSrTZIC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-Se3iqnhoufwC",
+    "title": "Combining retrosynthesis and mixed-integer optimization for minimizing the chemical inventory needed to realize a WHO essential medicines list",
+    "authors": "H Gao, CW Coley, TJ Struble, L Li, Y Qian, WH Green, KF Jensen",
+    "journal": "Reaction Chemistry & Engineering",
+    "citation": "5 (2), 367-376",
+    "year": 2020,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:Se3iqnhoufwC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-hFOr9nPyWt4C",
+    "title": "Using active learning for the computational design of polymer molecular weight distributions",
+    "authors": "Haifan Zhou, Yue Fang, Prof. Hanyu Gao",
+    "journal": "ACS Engineering Au",
+    "citation": "4 (2), 231-240",
+    "year": 2024,
+    "url": "https://doi.org/10.1021/acsengineeringau.3c00056",
+    "theme": "polymers"
+  },
+  {
+    "id": "scholar-hC7cP41nSMkC",
+    "title": "Machine learning and molecular fingerprint screening of high-performance 2D/3D MOF membranes for Kr/Xe separation",
+    "authors": "Qiuhong Huang, Xueying Yuan, Lifeng Li, Yaling Yan, Xiao Yang, Wei Wang, Yu Chen, Hong Liang, Prof. Hanyu Gao, Yufang Wu, Zhiwei Qiao",
+    "journal": "Chemical Engineering Science",
+    "citation": "280, 119031",
+    "year": 2023,
+    "url": "https://doi.org/10.1016/j.ces.2023.119031",
+    "theme": "other"
+  },
+  {
+    "id": "scholar-Zph67rFs4hoC",
+    "title": "Correction to automated chemical reaction extraction from scientific literature",
+    "authors": "J Guo, AS Ibanez-Lopez, H Gao, V Quach, CW Coley, KF Jensen, et al.",
+    "journal": "Journal of Chemical Information and Modeling",
+    "citation": "61 (8), 4124-4124",
+    "year": 2021,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:Zph67rFs4hoC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-M3NEmzRMIkIC",
+    "title": "Kinetic modeling for radical polymerization and depolymerization",
+    "authors": "Y Fang, H Gao",
+    "journal": "Current Opinion in Chemical Engineering",
+    "citation": "49, 101152",
+    "year": 2025,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:M3NEmzRMIkIC",
+    "theme": "polymers"
+  },
+  {
+    "id": "protein-motifs",
+    "title": "Systematic discovery and feature analysis of intertwined symmetric protein motifs for topology engineering",
+    "authors": "L Xu, P Deng, H Gao, WB Zhang",
+    "journal": "Giant",
+    "citation": "17, 100226",
+    "year": 2024,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:-f6ydRqryjwC",
+    "theme": "proteins"
+  },
+  {
+    "id": "scholar-4JMBOYKVnBMC",
+    "title": "A machine learning model for predicting the propagation rate coefficient in free-radical polymerization",
+    "authors": "Yiming Wang, Yue Fang, Haifan Zhou, Prof. Hanyu Gao",
+    "journal": "Molecules",
+    "citation": "29 (19), 4694",
+    "year": 2024,
+    "url": "https://doi.org/10.3390/molecules29194694",
+    "theme": "polymers"
+  },
+  {
+    "id": "scholar-KlAtU1dfN6UC",
+    "title": "Direct optimization across computer-generated reaction networks balances materials use and feasibility of synthesis plans for molecule libraries",
+    "authors": "Prof. Hanyu Gao, Jean Pauphilet, Thomas J. Struble, Connor W. Coley, Klavs F. Jensen",
+    "journal": "Journal of Chemical Information and Modeling",
+    "citation": "61 (1), 493-504",
+    "year": 2021,
+    "url": "https://doi.org/10.1021/acs.jcim.0c01032",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-hMod-77fHWUC",
+    "title": "Environmental, health and economic impact assessment of clean heating renovation: evidence from 88 cities in northern China",
+    "authors": "J Huang, H Wang, Z Liu, L Zhang, H Gao, Z Wang, Y Zheng, X Chen, et al.",
+    "journal": "Environmental Impact Assessment Review",
+    "citation": "115, 108023",
+    "year": 2025,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:hMod-77fHWUC",
+    "theme": "other"
+  },
+  {
+    "id": "scholar-maZDTaKrznsC",
+    "title": "De novo design of polymers with specified properties using reinforcement learning",
+    "authors": "H Zhou, Y Fang, L Li, P Liu, H Gao",
+    "journal": "Macromolecules",
+    "citation": "58 (11), 5477-5486",
+    "year": 2025,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:maZDTaKrznsC",
+    "theme": "polymers"
+  },
+  {
+    "id": "scholar-IWHjjKOFINEC",
+    "title": "RetroOOD: understanding out-of-distribution generalization in retrosynthesis prediction",
+    "authors": "Y Yu, L Yuan, Y Wei, H Gao, F Wu, Z Wang, X Ye",
+    "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "citation": "38 (1), 374-382",
+    "year": 2024,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:IWHjjKOFINEC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-O3NaXMp0MMsC",
+    "title": "Synthesis of cross-linked polyolefin elastomers with high performance yet good reprocessability",
+    "authors": "Y Xiao, L Zhu, H Gao, Q Wang, WJ Wang, BG Li, P Liu",
+    "journal": "Industrial & Engineering Chemistry Research",
+    "citation": "64 (9), 5080-5086",
+    "year": 2025,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:O3NaXMp0MMsC",
+    "theme": "polymers"
+  },
+  {
+    "id": "copolymers",
+    "title": "Large language models for automated data extraction and inverse design of copolymers with targeted glass transition temperatures",
+    "authors": "H. Zhou, Y. Fang, H. Ma, A. P. Roxas, P. Deng, G. Zhang, Y. Wang, Y. Zhang, W. Zhou, L. Li, F. H. Hung, Z. Luo, and H. Gao",
+    "journal": "Chemical Engineering Journal",
+    "citation": "529, 172634",
+    "year": 2026,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:NaGl4SEjCO4C",
+    "theme": "polymers"
+  },
+  {
+    "id": "scholar-qUcmZB5y_30C",
+    "title": "High-throughput computational screening and molecular fingerprint design of metal-organic framework adsorbents for separation of C3 components",
+    "authors": "C Cai, L Li, Y Guan, X Huang, S Ke, W Wang, Y Li, Y Yang, H Liang, S Li, et al.",
+    "journal": "Giant",
+    "citation": "17, 100223",
+    "year": 2024,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:qUcmZB5y_30C",
+    "theme": "other"
+  },
+  {
+    "id": "scholar-ns9cj8rnVeAC",
+    "title": "Synthesis of Chirally Chimeric Protein Nanoparticle Vaccines via Mirror‐Image Spy Chemistry",
+    "authors": "Songzi Kou, Chenbo Sun, Weitao Chen, Prof. Hanyu Gao, Fei Sun",
+    "journal": "Angewandte Chemie International Edition",
+    "citation": "64 (34), e202509419",
+    "year": 2025,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:ns9cj8rnVeAC",
+    "theme": "proteins"
+  },
+  {
+    "id": "scholar-blknAaTinKkC",
+    "title": "Designing catalysts to accelerate a protein–peptide assembly-reaction cascade",
+    "authors": "Y Sun, Y Fang, Y Liu, F Jiang, Z Lei, H Gao, WB Zhang",
+    "journal": "ACS Central Science",
+    "citation": "11 (7), 1166",
+    "year": 2025,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:blknAaTinKkC",
+    "theme": "proteins"
+  },
+  {
+    "id": "scholar-JV2RwH3_ST0C",
+    "title": "CSstep: Step-by-step exploration of the chemical space of drug molecules via multi-agent and multi-stage reinforcement learning",
+    "authors": "X Che, Y Zhao, Q Liu, F Yu, H Gao, L Zhang",
+    "journal": "Chemical Engineering Science",
+    "citation": "317, 122048",
+    "year": 2025,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:JV2RwH3_ST0C",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-YFjsv_pBGBYC",
+    "title": "A multitask learning model for predicting various types of metal–organic framework stability",
+    "authors": "Shengde Zhang, Zihao Wang, Prof. Hanyu Gao, Teng Zhou",
+    "journal": "Industrial & Engineering Chemistry Research",
+    "citation": "64 (29), 14576-14589",
+    "year": 2025,
+    "url": "https://doi.org/10.1021/acs.iecr.5c01161",
+    "theme": "other"
+  },
+  {
+    "id": "scholar-9yKSN-GCB0IC",
+    "title": "A Combined Computational and Experimental Study of Copolymerization Propagation Kinetics for 1‐Ethylcyclopentyl methacrylate and Methyl methacrylate",
+    "authors": "G Zhang, L Zhang, H Gao, IA Konstantinov, SG Arturo, D Yu, et al.",
+    "journal": "Macromolecular Theory and Simulations",
+    "citation": "25 (3), 263-273",
+    "year": 2016,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:9yKSN-GCB0IC",
+    "theme": "polymers"
+  },
+  {
+    "id": "scholar-iH-uZ7U-co4C",
+    "title": "Deep learning-assisted discovery of protein entangling motifs",
+    "authors": "Puqing Deng, Lianjie Xu, Ying Wei, Fei Sun, Linyan Li, Wen-Bin Zhang, Prof. Hanyu Gao",
+    "journal": "Biomacromolecules",
+    "citation": "26 (3), 1520-1529",
+    "year": 2025,
+    "url": "https://doi.org/10.1021/acs.biomac.4c01243",
+    "theme": "proteins"
+  },
+  {
+    "id": "scholar-vV6vV6tmYwMC",
+    "title": "Machine learning–driven multi-objective optimization of electrospun nanofibrous membranes design for membrane distillation",
+    "authors": "X Li, KQ Yan, X Wei, M Li, J Sun, Y Bi, L Shao, H Gao, AK An",
+    "journal": "Water Research",
+    "citation": "126093",
+    "year": 2026,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:vV6vV6tmYwMC",
+    "theme": "polymers"
+  },
+  {
+    "id": "scholar-g5m5HwL7SMYC",
+    "title": "Covalent Organic Framework-Oriented Chain Growth for High-Performance Polyolefins",
+    "authors": "Y Xiao, X Chen, X Huang, K Liu, B Zhu, W Li, M Sun, H Wang, S Shi, Z Ye, et al.",
+    "journal": "Macromolecules",
+    "citation": "58 (17), 9075-9082",
+    "year": 2025,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:g5m5HwL7SMYC",
+    "theme": "polymers"
+  },
+  {
+    "id": "scholar-k_IJM867U9cC",
+    "title": "Computational discovery and systematic analysis of protein entangling motifs in nature: from algorithm to database",
+    "authors": "P Deng, Y Zhang, L Xu, J Lyu, L Li, F Sun, WB Zhang, H Gao",
+    "journal": "Chemical Science",
+    "citation": "16 (20), 8998-9009",
+    "year": 2025,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:k_IJM867U9cC",
+    "theme": "proteins"
+  },
+  {
+    "id": "circular-pmma",
+    "title": "A unified kinetic Monte Carlo and Bayesian optimization framework for the circular design of poly (methyl methacrylate): From synthesis to recycling",
+    "authors": "Y. Fang, Y. Jin, and H. Gao",
+    "journal": "Chemical Engineering Journal",
+    "citation": "538, 176625",
+    "year": 2026,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:RYcK_YlVTxYC",
+    "theme": "polymers"
+  },
+  {
+    "id": "extraction",
+    "title": "Use of Machine Learning and Large Language Models in Chemical Information Extraction",
+    "authors": "Y. Chen, Y. Zhang, H. Zhou, C. T. Leung, and H. Gao",
+    "journal": "Annual Review of Chemical and Biomolecular Engineering",
+    "citation": "17, 417–441",
+    "year": 2026,
+    "url": "https://doi.org/10.1146/annurev-chembioeng-100724-080433",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-UebtZRa9Y70C",
+    "title": "Modeling and optimization of a two-stage MOF-based pressure/vacuum swing adsorption process coupled with material selection",
+    "authors": "K Leperi, H Gao, RQ Snurr, F You",
+    "journal": "Chemical Engineering Transactions",
+    "citation": "39, 277-282",
+    "year": 2014,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:UebtZRa9Y70C",
+    "theme": "other"
+  },
+  {
+    "id": "hydrogels",
+    "title": "Generating protein hydrogels with customizable stress relaxation behavior via deep learning-driven entanglement design",
+    "authors": "P Deng, Y Wu, HKF Fok, L Li, WB Zhang, F Sun, H Gao",
+    "journal": "Nature Communications",
+    "citation": "",
+    "year": 2026,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:HoB7MX3m0LUC",
+    "theme": "proteins"
+  },
+  {
+    "id": "proceduret5",
+    "title": "ProcedureT5: adaptive experimental procedure prediction with data-augmented pre-training and multi-source data integration",
+    "authors": "Y. Zhang, Y. Fang, H. Zhou, B. Yu, T. F. Fung, Q. Liu, C. Len, and H. Gao",
+    "journal": "Reaction Chemistry & Engineering",
+    "citation": "11, 1584–1598",
+    "year": 2026,
+    "url": "https://doi.org/10.1039/d5re00572h",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-mB3voiENLucC",
+    "title": "Machine learning in reaction engineering",
+    "authors": "H Gao",
+    "journal": "Artificial Intelligence in Manufacturing",
+    "citation": "139-166",
+    "year": 2024,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:mB3voiENLucC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-3s1wT3WcHBgC",
+    "title": "Guiding Computer-Aided Multistep Retrosynthesis with Complexity and Distance Logic",
+    "authors": "Z Tan, H Gao",
+    "journal": "2026 AIChE Annual Meeting",
+    "citation": "",
+    "year": 2026,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:3s1wT3WcHBgC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-pqnbT2bcN3wC",
+    "title": "Understanding Polymer Zip Length through the Lens of Mechanistic Modeling",
+    "authors": "SS Kozarekar, D Lin, G Deshmukh, Q Hu, L Ogunfowora, P Wu, B Savoie, et al.",
+    "journal": "Macromolecules",
+    "citation": "59 (18), 9986-9998",
+    "year": 2026,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:pqnbT2bcN3wC",
+    "theme": "polymers"
+  },
+  {
+    "id": "biaryls",
+    "title": "Enantioselective synthesis of ring-constrained biaryls via a twist-expand-seal strategy",
+    "authors": "Yuxing Cai, Yuxuan Zhang, Prof. Hanyu Gao, and Yong Huang",
+    "journal": "Nature Communications",
+    "citation": "17, 9095",
+    "year": 2026,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:2P1L_qKh6hAC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-M05iB0D1s5AC",
+    "title": "Encapsulated droplet array for intensified micromole-scale high-throughput reaction screening",
+    "authors": "Jie Chen, Huijie Chen, Wei Qu, Junjie Huang, Yajun Tan, Haowen Zhong, Rentao Zhang, Yilan Liu, Qiang Zhang, Prof. Hanyu Gao, Xiaoxue Wang, Peng Wang, Yiming Mo",
+    "journal": "Nature Communications",
+    "citation": "17 (1), 7277",
+    "year": 2026,
+    "url": "https://doi.org/10.1038/s41467-026-72535-0",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-HDshCWvjkbEC",
+    "title": "Automation of Flow Syntheses by AI Synthetic Route Design and Implementation",
+    "authors": "V Snieckus, EL McInturff",
+    "journal": "Synfacts",
+    "citation": "15 (12), 1457",
+    "year": 2019,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:HDshCWvjkbEC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-_FxGoFyzp5QC",
+    "title": "ASKCOS: Data-driven synthetic route design and validation for small organic molecules",
+    "authors": "C Coley, H Gao, W Green, K Jensen",
+    "journal": "ABSTRACTS OF PAPERS OF THE AMERICAN CHEMICAL SOCIETY",
+    "citation": "257",
+    "year": 2019,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:_FxGoFyzp5QC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-eQOLeE2rZwMC",
+    "title": "Machine learning for efficient and continuous retrosynthetic product design: a novel reaction identifier",
+    "authors": "P Plehiers, CW Coley, H Gao, WH Green, G Marin, C Stevens, et al.",
+    "journal": "International Conference on Mathematics in (bio) Chemical Kinetics and …",
+    "citation": "",
+    "year": 2018,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:eQOLeE2rZwMC",
+    "theme": "small-molecules"
+  },
+  {
+    "id": "scholar-UeHWp8X0CEIC",
+    "title": "Process Simulation and Optimization of Free Radical Polymerization",
+    "authors": "H Gao",
+    "journal": "Northwestern University",
+    "citation": "",
+    "year": 2017,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=zL4-oVYAAAAJ&pagesize=100&citation_for_view=zL4-oVYAAAAJ:UeHWp8X0CEIC",
+    "theme": "polymers"
+  }
+]

@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 
 const themes = [
-  ['all', 'All work'], ['small-molecules', 'Small molecules'], ['polymers', 'Polymers'], ['proteins', 'Proteins'],
+  ['all', 'All work'], ['small-molecules', 'Small molecules'], ['polymers', 'Polymers'], ['proteins', 'Proteins'], ['other', 'Other research'],
 ];
 type Citation = { id: string; authors: string; title: string; year: number; journal: string; citation: string; url: string; theme?: string; member?: string; name?: string };
 
