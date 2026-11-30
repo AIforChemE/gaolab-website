@@ -43,10 +43,10 @@ export default async function MemberProfile({ params }: ProfilePageProps) {
         </div>
       </header>
       <div className="profile-details">
-        <section>
-          <h2>Research interests</h2>
-          <p>{member.research}</p>
-        </section>
+        {member.interests && <section>
+          <h2>Research Interests</h2>
+          <ul>{member.interests.map(interest => <li key={interest}>{interest}</li>)}</ul>
+        </section>}
         <section>
           <h2>Education</h2>
           <ul>{member.education.map(({ program, institution }) => (

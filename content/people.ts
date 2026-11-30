@@ -6,7 +6,7 @@ export type Member = {
   bio: string;
   portrait: string;
   email?: string;
-  research: string;
+  interests?: string[];
   education: { program: string; institution: string }[];
 };
 
@@ -28,8 +28,7 @@ export const members: Member[] = [
         "institution": "Tsinghua University"
       }
     ],
-    "profileRole": "Principal Investigator",
-    "research": "Hanyu uses simulation, optimization and machine learning to study how polymer chains grow and to plan routes for making organic molecules."
+    "profileRole": "Principal Investigator"
   },
   {
     "name": "Puqing Deng",
@@ -45,7 +44,10 @@ export const members: Member[] = [
       }
     ],
     "profileRole": "Ph.D. Student",
-    "research": "Puqing uses deep learning to identify how protein chains intertwine. He designs new proteins with these arrangements to tune how protein gels respond to stress."
+    "interests": [
+      "Deep Learning",
+      "Protein Design"
+    ]
   },
   {
     "name": "Haifan Zhou",
@@ -65,7 +67,10 @@ export const members: Member[] = [
       }
     ],
     "profileRole": "Ph.D. Student",
-    "research": "Haifan uses deep learning to predict the reactivity of molecules. His earlier work explored how to choose conditions for chemical reactions."
+    "interests": [
+      "Deep Learning",
+      "Reaction Reactivity Prediction"
+    ]
   },
   {
     "name": "Fungho Hung",
@@ -89,7 +94,10 @@ export const members: Member[] = [
       }
     ],
     "profileRole": "Ph.D. Student",
-    "research": "Fung Ho uses machine learning to predict the sequence of steps that turns reactants into products."
+    "interests": [
+      "Machine Leaning",
+      "Reaction Mechanism Prediction"
+    ]
   },
   {
     "name": "Yuxuan Zhang",
@@ -113,7 +121,10 @@ export const members: Member[] = [
       }
     ],
     "profileRole": "Ph.D. Student",
-    "research": "Yuxuan uses deep learning to extract experimental details from chemistry papers and predict the steps needed to carry out a reaction."
+    "interests": [
+      "Deep Learning",
+      "Chemical Information Extraction"
+    ]
   },
   {
     "name": "Yufan Chen",
@@ -137,7 +148,10 @@ export const members: Member[] = [
       }
     ],
     "profileRole": "Ph.D. Student",
-    "research": "Yufan develops models that read molecular structures and reactions from diagrams. He also applies deep learning to medical images."
+    "interests": [
+      "Chemical Imformation Extraction",
+      "Medical Imaging"
+    ]
   },
   {
     "name": "Pengbo Wang",
@@ -157,7 +171,10 @@ export const members: Member[] = [
       }
     ],
     "profileRole": "Research Assistant",
-    "research": "Pengbo uses machine learning and computer simulations to study materials and their properties."
+    "interests": [
+      "Machine Learning",
+      "Computational Materials Science"
+    ]
   },
   {
     "name": "Zhichao Tan",
@@ -181,7 +198,10 @@ export const members: Member[] = [
       }
     ],
     "profileRole": "Ph.D. Student",
-    "research": "Zhichao uses machine learning to plan chemical syntheses by working backward from a target molecule to possible starting materials."
+    "interests": [
+      "Retrosynthesis Planning",
+      "Machine Learning"
+    ]
   },
   {
     "name": "Yujian Yuan",
@@ -205,7 +225,10 @@ export const members: Member[] = [
       }
     ],
     "profileRole": "Ph.D. Student",
-    "research": "Yujian uses artificial intelligence to turn chemical information into structured data."
+    "interests": [
+      "Chemical Information Extraction",
+      "Artificial Intelligence"
+    ]
   },
   {
     "name": "Jiaxin Xu",
@@ -229,7 +252,11 @@ export const members: Member[] = [
       }
     ],
     "profileRole": "Ph.D. Student",
-    "research": "Jiaxin uses machine learning to predict which conditions suit an organic reaction and how well the reaction will perform."
+    "interests": [
+      "Machine Learning",
+      "Reaction Condition Prediction",
+      "Reaction Performance Prediciton"
+    ]
   },
   {
     "name": "Bowen Yu",
@@ -249,7 +276,10 @@ export const members: Member[] = [
       }
     ],
     "profileRole": "MPhil Student",
-    "research": "Bowen uses deep learning to predict how organic reactions proceed. His goal is to use reaction data to design new reactions."
+    "interests": [
+      "Reaction Mechanism Prediction",
+      "Deep Learning"
+    ]
   },
   {
     "name": "Yue Fang",
@@ -273,7 +303,10 @@ export const members: Member[] = [
       }
     ],
     "profileRole": "Ph.D. Student",
-    "research": "Yue uses molecular dynamics simulations to study how the structure and motion of polymer chains influence material properties."
+    "interests": [
+      "Molecular Dynamics Simulation",
+      "Polymer"
+    ]
   },
   {
     "name": "Min Hu",
@@ -293,7 +326,10 @@ export const members: Member[] = [
     ],
     "profileRole": "Postdoctoral Fellow",
     "email": "yfangax@connect.ust.hk",
-    "research": "Min uses machine learning to screen potential catalysts and identify promising candidates for further study."
+    "interests": [
+      "Machine Learning",
+      "Catalysts Screening"
+    ]
   },
   {
     "name": "Tina Leung",
@@ -309,6 +345,9 @@ export const members: Member[] = [
     ],
     "profileRole": "Undergraduate Student",
     "email": "ctleungaf@connect.ust.hk",
-    "research": "Tina studies how deep learning can extract chemical information from research papers."
+    "interests": [
+      "Chemical information extraction",
+      "Artificial intelligence"
+    ]
   }
 ];
