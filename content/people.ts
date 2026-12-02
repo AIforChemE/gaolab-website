@@ -388,7 +388,7 @@ export const members: Member[] = [
     ],
     "education": [
       {
-        "program": "Ph.D. in Chemical and Biomolecular Engineering (in progress)",
+        "program": "Ph.D. in Chemical and Biomolecular Engineering",
         "institution": "The Hong Kong University of Science and Technology"
       },
       {
