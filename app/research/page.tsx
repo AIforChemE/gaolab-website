@@ -26,7 +26,7 @@ export default function Research() {
                 <p>{area.detail}</p>
                 <div className="research-links">
                   <Link href={`/publications/#${paper.id}`}>Related publication ↗</Link>
-                  <Link href={`/people/${member.slug}/`}>{member.name} ↗</Link>
+                  <span>{member.name}</span>
                 </div>
               </div>
               <ResearchFigure figure={area.figure} />
