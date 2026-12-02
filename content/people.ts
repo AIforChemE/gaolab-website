@@ -364,6 +364,10 @@ export const members: Member[] = [
     ],
     "education": [
       {
+        "program": "Ph.D. in Chemical and Biomolecular Engineering",
+        "institution": "The Hong Kong University of Science and Technology"
+      },
+      {
         "program": "M.Eng. in Chemical Engineering (Sep 2023 – Jun 2026)",
         "institution": "Guangdong University of Technology (GDUT)"
       },
