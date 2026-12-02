@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { ResearchFigure } from '../research-figure';
-import { members } from '../../content/people';
 import { research, publications } from '../../content/site';
 
 export const metadata = { title: 'Research' };
@@ -16,7 +15,6 @@ export default function Research() {
       <div className="topic-list">
         {research.map((area) => {
           const paper = publications.find(({ id }) => id === area.paper)!;
-          const member = members.find(({ slug }) => slug === area.featuredMember)!;
           return (
             <section className="topic research-topic" id={area.id} key={area.id}>
               <div>
@@ -26,7 +24,6 @@ export default function Research() {
                 <p>{area.detail}</p>
                 <div className="research-links">
                   <Link href={`/publications/#${paper.id}`}>Related publication ↗</Link>
-                  <span>{member.name}</span>
                 </div>
               </div>
               <ResearchFigure figure={area.figure} />
