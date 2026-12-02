@@ -349,5 +349,56 @@ export const members: Member[] = [
       "Chemical information extraction",
       "Artificial intelligence"
     ]
+  },
+  {
+    "slug": "ting-wu",
+    "name": "Ting Wu",
+    "role": "PhD students",
+    "profileRole": "Ph.D. Student",
+    "bio": "Ting combines classical thermodynamics and computational chemistry to predict phase behavior and design solvent formulations for complex multiphase systems. She uses multiscale molecular simulations and machine learning to predict activity coefficients, excess Gibbs free energies, and solid–liquid and liquid–liquid equilibria.",
+    "portrait": "/people/ting-wu.jpg",
+    "interests": [
+      "Predictive thermodynamics and solvent design for multiphase systems",
+      "Thermodynamic properties, excess Gibbs free energy and phase equilibria",
+      "AI for science and multiscale molecular simulation"
+    ],
+    "education": [
+      {
+        "program": "M.Eng. in Chemical Engineering (Sep 2023 – Jun 2026)",
+        "institution": "Guangdong University of Technology (GDUT)"
+      },
+      {
+        "program": "B.Eng. in Chemical Engineering and Technology (Sep 2019 – Jun 2023)",
+        "institution": "Guangdong University of Technology (GDUT)"
+      }
+    ]
+  },
+  {
+    "slug": "hassan-nawaz",
+    "name": "Hassan Nawaz",
+    "role": "PhD students",
+    "profileRole": "Ph.D. Student",
+    "bio": "Hassan Nawaz received his Bachelor's degree in Analytical Chemistry from the University of Agriculture Faisalabad, Pakistan, under the supervision of Dr. Raja Adil Sarfraz. He subsequently joined Xiamen University, China, where he earned his Master of Science degree in Physical Chemistry under the supervision of Prof. Pavlo Dral.\n\nDuring his master's studies, his research focused on the development and benchmarking of AI agents for computational chemistry, as well as the development of machine-learning interatomic potentials aimed at achieving accuracy beyond conventional Density Functional Theory (DFT) methods.\n\nHe is currently pursuing a Ph.D. in Chemical and Biomolecular Engineering under the supervision of Prof. Hanyu Gao. His doctoral research focuses on understanding protein topology and leveraging data-driven approaches for the discovery and design of functional polymers. His broader research interests lie at the intersection of artificial intelligence, computational chemistry, molecular science, and materials discovery.",
+    "portrait": "/people/hassan-nawaz.jpg",
+    "interests": [
+      "Protein topology",
+      "Data-driven discovery and design of functional polymers",
+      "AI agents for computational chemistry",
+      "Machine-learning interatomic potentials"
+    ],
+    "education": [
+      {
+        "program": "Ph.D. in Chemical and Biomolecular Engineering (in progress)",
+        "institution": "The Hong Kong University of Science and Technology"
+      },
+      {
+        "program": "M.Sc. in Physical Chemistry",
+        "institution": "Xiamen University"
+      },
+      {
+        "program": "Bachelor’s degree in Analytical Chemistry",
+        "institution": "University of Agriculture Faisalabad"
+      }
+    ]
   }
 ];

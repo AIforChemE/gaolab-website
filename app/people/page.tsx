@@ -27,7 +27,7 @@ export default function People() {
             {members.filter((member) => member.role === role).map((member) => (
               <li key={member.slug}>
                 <Link className="member-card" href={`/people/${member.slug}/`}>
-                  <Image className="member-portrait" src={member.portrait} alt="" width={320} height={320} unoptimized />
+                  <Image className="member-portrait" src={member.portrait.startsWith('/') ? (process.env.NEXT_PUBLIC_BASE_PATH || '') + member.portrait : member.portrait} alt="" width={320} height={320} unoptimized />
                   <h3>{member.name}</h3>
                 </Link>
               </li>

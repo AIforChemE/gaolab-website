@@ -34,7 +34,7 @@ export default async function MemberProfile({ params }: ProfilePageProps) {
     <article className="wrap page">
       <Link className="people-back" href="/people/">← Back to People</Link>
       <header className="member-profile">
-        <Image className="member-portrait" src={member.portrait} alt={member.name} width={480} height={480} unoptimized />
+        <Image className="member-portrait" src={member.portrait.startsWith('/') ? (process.env.NEXT_PUBLIC_BASE_PATH || '') + member.portrait : member.portrait} alt={member.name} width={480} height={480} unoptimized />
         <div>
           <p className="eyebrow">{member.profileRole} · Chemical and Biological Engineering, HKUST</p>
           <h1>{member.name}</h1>
